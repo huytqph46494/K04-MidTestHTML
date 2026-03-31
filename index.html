@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trịnh Quốc Huy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(#EFEBFD);
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 1100px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            padding: 40px 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .search-bar {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 16px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-size: 17px;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .search-input:focus {
+            border-color: #6b46c1;
+            box-shadow: 0 0 0 4px rgba(107, 70, 193, 0.1);
+        }
+
+        .use-map-btn {
+            background: #2d1b4a;
+            color: white;
+            border: none;
+            padding: 16px 28px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+        }
+
+        .use-map-btn:hover {
+            background: #281A51;
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .category {
+            height: 140px;
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #2d2d2d;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .category:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        .furniture { background: #FFECEC; }
+        .property   { background: #F7ECFF; }
+        .job        { background: #ECF0FF; }
+        .travel     { background: #D7F9F3; }
+        .boat       { background: #E2FFD4; }
+        .mc         { background: #FFFFFF; }
+        .economy    { background: #FFF3C9; }
+        .holiday    { background: #FFD9C9; }
+
+        .icon {
+            font-size: 32px;
+            margin-bottom: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="search-bar">
+            <input type="text" class="search-input" placeholder="Search for a part-time job">
+            <button class="use-map-btn"><i class="fa-regular fa-map"></i>
+                Use map
+            </button>
+        </div>
+        <div class="categories">
+            <div class="category furniture">
+                <div class="icon"><i class="fa-light fa-house"></i></div>
+                <div>Furniture</div>
+            </div>
+            
+            <div class="category property">
+                <div class="icon"><i class="fa-light fa-couch"></i></div>
+                <div>Property</div>
+            </div>
+            
+            <div class="category job">
+                <div class="icon"><i class="fa-light fa-city"></i></div>
+                <div>Job</div>
+            </div>
+            
+            <div class="category travel">
+                <div class="icon"><i class="fa-solid fa-plane"></i></div>
+                <div>Travel</div>
+            </div>
+            
+            <div class="category boat">
+                <div class="icon"><i class="fa-solid fa-sailboat"></i></div>
+                <div>Boat</div>
+            </div>
+            
+            <div class="category mc">
+                <div class="icon"><i class="fa-solid fa-bicycle"></i></div>
+                <div>MC</div>
+            </div>
+            
+            <div class="category economy">
+                <div class="icon"><i class="fa-regular fa-camera"></i></div>
+                <div>Economy</div>
+            </div>
+            
+            <div class="category holiday">
+                <div class="icon"><i class="fa-light fa-house"></i></div>
+                <div>Holiday</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
